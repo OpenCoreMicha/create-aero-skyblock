@@ -1,6 +1,6 @@
 # Create: Aero Skyblock
 
-A world type for **Minecraft 1.21.1 / NeoForge** that turns Create and Create Aeronautics into a skyblock.
+A Mod for **Minecraft 1.21.1 / NeoForge** that turns Create and Create Aeronautics into a skyblock.
 You start on a small island in the void. Build up with Create, then build an airship and fly
 to floating islands for more resources.
 
