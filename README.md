@@ -6,7 +6,7 @@ to floating islands for more resources.
 
 ![Spawn airship preview](airship-preview.png)
 
-**Download:** [create-aero-skyblock-1.2.0.jar](create-aero-skyblock-1.2.0.jar?raw=true)
+**[⬇ Download the latest release](https://github.com/OpenCoreMicha/create-aero-skyblock/releases/latest)**
 
 ## Requirements
 - NeoForge 21.1.x for Minecraft 1.21.1
@@ -14,7 +14,7 @@ to floating islands for more resources.
 - Create Aeronautics 1.3+ (required; it bundles Create Simulated and needs the Sable physics mod)
 
 ## Install & play
-1. Put `create-aero-skyblock-1.2.0.jar` in your `mods` folder next to Create and Create Aeronautics.
+1. Download the `.jar` from the [latest release](https://github.com/OpenCoreMicha/create-aero-skyblock/releases/latest) and put it in your `mods` folder next to Create and Create Aeronautics.
 2. Create a world → **More World Options** → **World Type: Create Aero Skyblock**.
 3. Open the chest on the starting island.
 
